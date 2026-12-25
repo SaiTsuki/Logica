@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# editors and OS
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
